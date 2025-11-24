@@ -55,7 +55,7 @@ The most critical aspect of this lab was **troubleshooting protocol and policy c
 
 For a full, step-by-step breakdown of the network construction, command execution, and deep analysis of all protocols and policies, please see the complete technical whitepaper:
 
-* [**security\_lab\_whitepaper.md**](https://www.google.com/search?q=security_lab_whitepaper.md) (The full lab report)
+* [**security\_lab\_whitepaper.md**](security_lab_whitepaper.md) (The full lab report)
 
 ## **📸 Screenshots**
 
